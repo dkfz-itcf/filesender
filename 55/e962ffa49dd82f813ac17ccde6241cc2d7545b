@@ -1,0 +1,14 @@
+www/oidc.php
+  h_0cce7017a8a3f3 68-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "55e962ffa49dd82f813ac17ccde6241cc2d7545b",
+  "prompts": {},
+  "humans": {
+    "h_0cce7017a8a3f3": {
+      "author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
