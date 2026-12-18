@@ -1,0 +1,18 @@
+classes/exceptions/AuthExceptions.class.php
+  h_0cce7017a8a3f3 60-61,63,66-67,69-73
+www/index.php
+  h_0cce7017a8a3f3 51-57,62-94
+classes/auth/AuthSPOidc.class.php
+  h_0cce7017a8a3f3 143-152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a0798904e4cdd0ee6a30f596a14f85a335486f0",
+  "prompts": {},
+  "humans": {
+    "h_0cce7017a8a3f3": {
+      "author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
