@@ -1,0 +1,16 @@
+www/js/terasender/terasender.js
+  h_0cce7017a8a3f3 222-256
+www/js/terasender/terasender.js.orig
+  h_0cce7017a8a3f3 1-990
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ab57b857d1fa37ad651922b0db474183aef1f488",
+  "prompts": {},
+  "humans": {
+    "h_0cce7017a8a3f3": {
+      "author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
