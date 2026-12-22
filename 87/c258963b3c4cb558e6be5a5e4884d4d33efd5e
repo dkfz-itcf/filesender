@@ -1,0 +1,19 @@
+www/js/transfer.js
+  s_888a887d3383be::t_fbc3075aab1502 1162-1175,1178-1203
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "87c258963b3c4cb558e6be5a5e4884d4d33efd5e",
+  "prompts": {},
+  "sessions": {
+    "s_888a887d3383be": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d636f4288ffe21Lf4yA9DlQM8H",
+        "model": "deepseek-v4.1-flash-at-hzdr"
+      },
+      "human_author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
