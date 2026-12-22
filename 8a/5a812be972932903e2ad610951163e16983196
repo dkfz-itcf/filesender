@@ -1,0 +1,20 @@
+scripts/admin/transfers.php
+  s_81159722caf704::t_76ae0e01db694a 47-50
+  s_81159722caf704::t_93d9ba714a63f6 1-46,51-455
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8a5a812be972932903e2ad610951163e16983196",
+  "prompts": {},
+  "sessions": {
+    "s_81159722caf704": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_de8649bc5ffe4cF5A5wCLKaw6w",
+        "model": "dkfz/complex"
+      },
+      "human_author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
