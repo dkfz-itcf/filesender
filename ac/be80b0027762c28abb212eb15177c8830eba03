@@ -1,0 +1,19 @@
+scripts/client/filesender.py
+  s_81159722caf704::t_8bfe88bac1ca2a 73-114,185,239-262,927-931
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "acbe80b0027762c28abb212eb15177c8830eba03",
+  "prompts": {},
+  "sessions": {
+    "s_81159722caf704": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_de8649bc5ffe4cF5A5wCLKaw6w",
+        "model": "deepseek-v4.1-flash-at-hzdr"
+      },
+      "human_author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
