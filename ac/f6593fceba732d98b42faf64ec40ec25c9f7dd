@@ -1,0 +1,21 @@
+classes/exceptions/TokenExceptions.class.php
+  s_81159722caf704::t_a9dc38c322d301 67-71
+classes/exceptions/GuestExceptions.class.php
+  s_81159722caf704::t_57ff3db3498d47 53-57,163-167
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "acf6593fceba732d98b42faf64ec40ec25c9f7dd",
+  "prompts": {},
+  "sessions": {
+    "s_81159722caf704": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_de8649bc5ffe4cF5A5wCLKaw6w",
+        "model": "deepseek-v4.1-flash-at-hzdr"
+      },
+      "human_author": "Florian Döring <24792629+flowdnb@users.noreply.github.com>"
+    }
+  }
+}
